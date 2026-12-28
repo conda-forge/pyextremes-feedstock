@@ -1,5 +1,5 @@
 {% set name = "pyextremes" %}
-{% set version = "2.7.0" %}
+{% set version = "2.7.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/georgebv/{{ name }}/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: a3a666efcbbe6c3b7e5a1a5a691df51fe459a8683426c929cb061f2aab01f9e0
+  sha256: 5df2b1f2c260be6cac58724da19e1d0ebe74212f53964c958d7b7c3a48c47461
 
 build:
   noarch: python
